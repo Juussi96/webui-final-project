@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <title>DokumentaatioLoppuJH</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="styles4.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">Jussi's Website</div>
+
+      <div id="navigation">
+        <a href="index.html">Homepage</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="MichaelJordan.html">#23</a>
+        <a href="Dokumentaatio.html">About</a>
+        <a href="thanks.html">Thanks</a>
+      </div>
+
+      <div class="dropdown">
+        <button class="dropbtn">Dropdown</button>
+        <div class="dropdown-content">
+          <a href="index.html">Homepage</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="MichaelJordan.html">#23</a>
+          <a href="Dokumentaatio.html">About</a>
+          <a href="thanks.html">Thanks</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="row">
+      <div class="col-sm-6">
+        <img
+          class="img-responsive"
+          id="koulukuva"
+          src="kuvia2/koulukuva2.jfif"
+          alt="SchoolPicture"
+        />
+      </div>
+      <div class="col-sm-6" id="diary">
+        <h1>Dokumentaatio</h1>
+        <p>Web Ui, HTKA0030-3005</p>
+        <p id="typing"></p>
+        <h3>Tiedot</h3>
+
+        <p>Jussi Haverinen</p>
+        <p>HTK23S1</p>
+        <p>AE8649</p>
+
+        <h3>Aihe</h3>
+        <p>Michael Jordan</p>
+        <h3>Sivut:</h3>
+        <p>Pääsivu, asia sivu, galleria, about, thanks</p>
+        <h3>Aloitus</h3>
+        <p>
+          Aloitin tekemään projektia syys-/lokakuun aikana, tein tuolloin
+          pääsivun ja toisen sivun pohjan. Katsoin internetistä ohjeita, kuinka
+          saada taustakuva (background-img) liikkumaan (hengitys). Teoriassa se
+          zoomaa taustakuvaa lähemmäksi ja palauttaa takaisin, sen asetettuihin
+          arvoihin. Nettisivuille aiheeksi valitsin aluksi Avengers hahmoista
+          kertovan sivuston.
+        </p>
+
+        <p>
+          Aihe oli ehkä liian laaja, joten vaihdoin teeman viikolla 46 koripallo
+          legendaan Michael Jordaniin. Samaisena viikkona aloitin tekemään kuva
+          galleria sivustoa käyttäen w3schools.com sivuilta löydetystä
+          materiaalista = ”Bootstrap 5 tutorial”. Tämän avulla sain sivuston
+          aluille. Valmiit luokat (class) bootstrapin kautta, auttoivat minua
+          paljon kuvien ja tekstien responsivisuuden kanssa sivustolla.
+          Ajattelin tehdä sivustolle kuviin linkit, kun klikkaa kuvaa, se menisi
+          suoraan ns. artikkelisivuston/asiasivuston ”ankkuripisteisiin” missä
+          kerron klikatun kuvan aiheesta. Esimerkiksi laitoin kuvan galleria
+          sivustolle, jossa Michael Jordan lyö baseball ottelussa, kuvaa
+          klikkaamalla siirtyy ns. asiasivustolle, jossa kerron Jordanin
+          baseball urasta.
+        </p>
+
+        <p>
+          (Bootsrap tarjosi valmiin responsiivisen suunnittelun, joten sinun ei
+          itse rueta miettimään mukautumista eri näyttökokoihin.)
+        </p>
+
+        <p>
+          Sain tehtyä viikolla 47 sivustoille paremmin responsoivat ”footerit”
+          jalkalistat. Tein sivustoille missä myös käytin Bootstrappia, oman
+          navigaatio palkin. (Vaikka bootstrap:lla olisi ollut tarjottavissa
+          esim valmis navigaatiopalkki, halusin kuitenkin tehdä aikaisempiin
+          sivujen malliin sopivan) Näillä sivustoilla footerin ja navigaatio
+          palkin sivulle jäi outo tyhjä tila. Sain sen korjattua, kun laitoin
+          css tiedostoon overflow-x: hidden. Viikolla 47 aloitin myös tekemään
+          dokumentaatio sivustoa, missä on tietojani ja kerron vähän sivustosta.
+          Asetin dokumentaatio sivustolle vaihtelevan taustakuvan omista
+          otetuista valokuvista.
+        </p>
+        <p>
+          Joulukuun alussa viimeistelin työtäni. Muokkasin tekstejä yms. Käytin
+          <a
+            href="//www.w3schools.com/howto/tryit.asp?filename=tryhow_css_js_dropdown_hover"
+            >w3schools.dropdown_hover</a
+          >
+          + <a href="https://chat.openai.com/">chatGpt:tä</a>
+          jonka avulla sain dropdown menun ja myös toimivan sellaisen (Olisin
+          tässäkin voinut hyödyntää Bootstappia). Säädin myös responsiivisuuden
+          kanssa loppuajan ennen palauttamista.
+        </p>
+        <p>
+          Testasin sivustoja Google Chrome ja Mozilla Firefoxilla. Ajoin myös
+          html ja css sivustot validatorin läpi. Muutamia virheitä tuli, mutta
+          sain ne korjattua. Suurimmaksi osaksi minulta puuttui img tiedostoista
+          (alt="") merkinnät.
+        </p>
+
+        <h3>Layout</h3>
+        <p>
+          Yritin tehdä layoutista helposti luettavan ja selkeän. Navigoinnit
+          yms. olisivat yksinkertaiset ja toimivat.
+        </p>
+        <h3>Kuvia</h3>
+        <p><a href="https://pixabay.com/fi">Pixabay</a></p>
+        <p><a href="https://www.pexels.com/fi-fi/">Pexels</a></p>
+        <p><a href="https://Google.fi/">Google</a></p>
+        <h3>Fontteja</h3>
+        <p>
+          Black Ops One, Cinzel, monospace, Kanit, Arial Helvetica, Bebas Neue
+        </p>
+        <h3>Lähteet</h3>
+        <p>
+          <a
+            href="https://stackoverflow.com/questions/34976706/how-to-make-a-background-image-zoom-in-and-out-slowly"
+            >Background effect
+          </a>
+        </p>
+        <p>
+          <a href="https://www.w3schools.com/css/css_website_layout.asp"
+            >Colums & Rows</a
+          >
+        </p>
+        <p>
+          <a
+            href="https://stackoverflow.com/questions/56409340/keyframes-gradient-background-is-not-animated"
+            >Gradient</a
+          >
+        </p>
+
+        <p>w3schools, chatGpt, opetusmateriaalit, Google</p>
+        <h3>Kirjastot / framework</h3>
+        <p>
+          GoogleFonts, Bootstap (Käytin bootstrappia kahdella sivultolla saamaan
+          responsiiviset kuvat + tekstit)
+        </p>
+        <img
+          src="kuviaEsim/Screenshot_Folders.jpg"
+          class="img-responsive"
+          id="kansioRakenne"
+          alt="Folder"
+        />
+      </div>
+    </div>
+
+    <footer>
+      <div class="col-sm-4">
+        <ul>
+          <li class="footerText">Jussi Haverinen</li>
+          <li class="footerText">AE8649</li>
+          <li class="footerText">HTK23</li>
+        </ul>
+      </div>
+      <div class="col-sm-4" id="container555"></div>
+
+      <div class="col-sm-4" id="container666">
+        <ul>
+          <li class="logotxt">
+            <img
+              src="kuvia2/facebook-icon_square_32x32.png"
+              class="kuva1"
+              alt="facebookLogo"
+            />Facebook
+          </li>
+          <li class="logotxt">
+            <img
+              src="kuvia2/instagram-icon_square_32x32.png"
+              class="kuva1"
+              alt="instagramLogo"
+            />Instagram
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

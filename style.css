@@ -1,0 +1,255 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  font-family: monospace;
+  animation: breath 30s linear infinite;
+  background: url(kuvia2/moon-4919501_1920.jpg) center center no-repeat;
+}
+div.dropdown {
+  display: none;
+}
+@media only screen and (max-width: 1200px) {
+  body {
+    animation: none;
+  }
+}
+
+@media only screen and (max-width: 1030px) {
+  #navigation {
+    font-size: 20px;
+    font-weight: 900;
+  }
+}
+
+@media only screen and (max-width: 850px) {
+  div.logo {
+    font-size: 70%;
+  }
+
+  html,
+  body {
+    max-height: 100%;
+    height: 100%;
+  }
+
+  #navigation {
+    height: 50%;
+    font-size: 20px;
+    display: none;
+  }
+
+  div.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .dropbtn {
+    background-color: rgb(103, 3, 3);
+    border-radius: 10%;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-right: 1rem;
+  }
+  /* Style the dropdown content (hidden by default) */
+  .dropdown-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    position: absolute;
+    background-color: #f9f9f9;
+    font-size: 50%;
+    right: 1%;
+    border-radius: 5%;
+    min-width: 160px;
+    border: 2px solid black;
+    z-index: 1;
+  }
+
+  /* Style the links inside the dropdown */
+  .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+
+  /* Change color on hover */
+  .dropdown-content a:hover {
+    background-color: rgb(103, 3, 3);
+    transition: 1s;
+  }
+
+  /* Show the dropdown menu on hover */
+  .dropdown:hover .dropdown-content {
+    max-height: 300px; /* Adjust the value based on your content height */
+    transition: max-height 0.3s ease-in;
+  }
+  .otsikoita h1,
+  h2,
+  p {
+    font-size: 100%;
+    padding-top: 2rem;
+  }
+
+  .btn-moving-gradient--red {
+    margin-top: 2rem;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  body {
+    animation: none;
+  }
+  html {
+    height: 100%;
+  }
+  html {
+    height: 100%;
+  }
+  .kuva1 {
+    width: 5%;
+    margin: 0;
+  }
+}
+
+@media only screen and (max-width: 350px) {
+  .btn {
+    display: none;
+  }
+  footer.footer p {
+    font-size: 75%;
+  }
+
+  .kuva1 {
+    display: none;
+  }
+  div.logo {
+    font-size: 50%;
+  }
+  h1,
+  h2,
+  p {
+    font-size: 50%;
+  }
+  .btn-moving-gradient--red {
+    width: 25%;
+  }
+}
+
+@keyframes breath {
+  0% {
+    background-size: 140% auto;
+  }
+  50% {
+    background-size: 180% auto;
+  }
+  100% {
+    background-size: 140% auto;
+  }
+}
+
+nav {
+  height: 8rem;
+  background: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+}
+
+#navigation {
+  position: absolute;
+  right: 0;
+}
+
+.logo {
+  color: red;
+  font-size: 1.5rem;
+  padding-left: 2rem;
+  font-size: 100%;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(103, 3, 3);
+  padding: 1.5rem;
+}
+
+a:hover {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  transition: color 1s ease-in-out;
+}
+
+.otsikoita {
+  flex: 1;
+
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  color: white;
+  font-weight: 900;
+}
+.otsikoita p {
+  padding-bottom: 10rem;
+}
+
+.footer {
+  width: 100%;
+  height: 100px;
+
+  background: #000;
+
+  margin-top: auto;
+}
+
+.footer p {
+  color: white;
+  font-size: 1rem;
+  margin-left: 2rem;
+  padding-top: 1.5rem;
+}
+.kuva1 {
+  margin-right: 2rem;
+  float: right;
+  border-radius: 15%;
+}
+.btn {
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 5rem;
+}
+.btn:hover .btn-slide-show-text1 {
+  margin-left: 65px;
+}
+.btn-moving-gradient {
+  height: 55px;
+  width: 200px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  background-size: 300% 100%;
+  border-radius: 50px;
+}
+.btn-moving-gradient:hover {
+  transition: all 2s ease-in-out 0s;
+  background-position: 100% 0px;
+  color: white;
+}
+.btn-moving-gradient--red {
+  background-image: linear-gradient(
+    90deg,
+    rgb(0, 0, 0),
+    rgb(239, 35, 60),
+    rgb(0, 0, 0)
+  );
+}

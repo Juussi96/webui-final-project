@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Ultra&family=Vina+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ultra&family=Vina+Sans&display=swap');
+
+nav {
+  height: 9.5rem;
+  background: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+}
+div.dropdown {
+  display: none;
+}
+
+html,
+body {
+  font-family: monospace;
+  background: radial-gradient(circle at 90% 80%, rgb(103, 3, 3), black);
+  width: 100%;
+  overflow-x: hidden;
+  color: black;
+}
+
+.row {
+  align-items: center;
+}
+
+h2 {
+  font-size: 250%;
+  margin: 1rem;
+  font-family: 'Ultra', 'Vina Sans';
+  color: white;
+}
+h2:hover {
+  color: gold;
+  transition: 3s;
+}
+#twentyThree {
+  font-size: 400%;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(103, 3, 3);
+  padding: 2.35rem;
+}
+a:hover {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  transition: color 1s ease-in-out;
+}
+#navigation {
+  position: absolute;
+  right: 0;
+}
+
+.logo {
+  color: red;
+  font-size: 1.5rem;
+  padding-left: 2rem;
+  font-size: 100%;
+}
+
+.img-responsive {
+  width: 90%;
+}
+
+img {
+  border-radius: 50%;
+  filter: grayscale(100%);
+}
+img:hover {
+  filter: none;
+  transition: 8s ease-in-out;
+  border-radius: 40%;
+}
+p {
+  font-size: 35px;
+  align-items: center;
+}
+img.img-responsive {
+  margin: 1rem;
+}
+
+#legendary23 {
+  height: 70rem;
+}
+#career {
+  height: 70rem;
+}
+#jump {
+  height: 70rem;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  bottom: 0;
+  height: 100px;
+  background-color: #000;
+}
+
+footer p {
+  color: white;
+  font-size: 1.5rem;
+  margin-left: 2rem;
+}
+footer.row {
+  margin: 0;
+}
+
+.donk {
+  width: 1rem;
+}
+
+.kuva1 {
+  border-radius: 25%;
+  filter: none;
+  float: right;
+  margin: 1rem;
+}
+
+@media only screen and (max-width: 1200px) {
+  nav a {
+    font-size: 75%;
+  }
+}
+
+@media only screen and (max-width: 999px) {
+  div.logo {
+    font-size: 70%;
+  }
+
+  #navigation {
+    height: 50%;
+    font-size: 20px;
+    display: none;
+  }
+  div.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .dropbtn {
+    background-color: rgb(103, 3, 3);
+    border-radius: 10%;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-right: 1rem;
+  }
+  /* Style the dropdown content (hidden by default) */
+  .dropdown-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    position: absolute;
+    background-color: #f9f9f9;
+    font-size: 50%;
+    right: 1%;
+    border-radius: 5%;
+    min-width: 160px;
+    border: 2px solid black;
+    z-index: 1;
+  }
+
+  /* Style the links inside the dropdown */
+  .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+
+  /* Change color on hover */
+  .dropdown-content a:hover {
+    background-color: rgb(103, 3, 3);
+    transition: 1s;
+  }
+
+  /* Show the dropdown menu on hover */
+  .dropdown:hover .dropdown-content {
+    max-height: 300px; /* Adjust the value based on your content height */
+    transition: max-height 0.3s ease-in;
+  }
+}
+@media only screen and (max-width: 920px) {
+  #twentyThree {
+    font-size: 250%;
+  }
+}
+
+@media only screen and (max-width: 769px) {
+  footer.row {
+    height: 120px;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  h2 {
+    font-size: 150%;
+  }
+}
+@media only screen and (min-width: 575px) {
+  div.col-sm-4 {
+    align-items: center;
+    text-align: center;
+    top: 25rem;
+  }
+  div.col-sm8,
+  div.col-sm-4 {
+    margin-top: 2rem;
+  }
+  #jumpman {
+    margin-top: 50%;
+  }
+}
+@media only screen and (max-width: 575px) {
+  h2 {
+    border: 1px solid gold;
+    margin-top: 1rem;
+    text-align: center;
+  }
+  #jordanBaseball {
+    margin-top: 5rem;
+  }
+}
+
+@media only screen and (max-width: 400px) {
+  .kuva1 {
+    width: 9%;
+  }
+  img.img-responsive {
+    width: 100%;
+  }
+
+  footer p {
+    font-size: 100%;
+  }
+  div.logo {
+    font-size: 50%;
+  }
+  footer.row {
+    width: 100%;
+  }
+  img {
+    width: 85%;
+  }
+  h2 {
+    font-size: 100%;
+  }
+}
+@media only screen and (max-width: 400px) {
+  #twentyThree {
+    font-size: 200%;
+  }
+}
+@media only screen and (max-width: 280px) {
+  #twentyThree {
+    font-size: 115%;
+  }
+  button.dropbtn {
+    font-size: 40%;
+  }
+}
+@media only screen and (max-width: 260px) {
+  div.logo {
+    font-size: 35%;
+  }
+}

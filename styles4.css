@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Vina+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kanit:wght@200&display=swap');
+
+.logo {
+  color: red;
+  padding-left: 2rem;
+  font-size: 150%;
+}
+html {
+  overflow-x: hidden;
+}
+@keyframes breath {
+  0% {
+    background-image: url(kuviaEsim/koulukuvii/7.jpg);
+  }
+  35% {
+    background-image: url(kuviaEsim/koulukuvii/6.jpg);
+  }
+
+  75% {
+    background-image: url(kuviaEsim/koulukuvii/1.jpg);
+  }
+  100% {
+    background-image: url(kuviaEsim/koulukuvii/7.jpg);
+  }
+}
+
+html {
+  overflow-x: hidden;
+}
+body {
+  width: 100%;
+  font-family: monospace;
+  background-position: center;
+  animation: breath 30s infinite;
+}
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 130%;
+}
+#diary {
+  background: radial-gradient(
+    circle at 100% 1%,
+    rgb(60, 1, 1),
+    rgb(255, 119, 0)
+  );
+  opacity: 90%;
+  border-radius: 2.5%;
+}
+h1,
+h2,
+h3 {
+  color: black;
+  font-weight: bold;
+  font-family: 'Kanit', sans-serif;
+  text-decoration: underline;
+}
+p,
+li {
+  margin: 1.5rem;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 900;
+  color: black;
+}
+#link {
+  font-size: 100%;
+}
+
+nav {
+  height: 13rem;
+  background: #000;
+  display: flex;
+  right: 0;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 120%;
+  width: 100%;
+  background: none;
+}
+div.dropdown {
+  display: none;
+}
+nav:hover {
+  opacity: 80%;
+  transition: 5s;
+}
+
+div#navigation {
+  text-align: right;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(103, 3, 3);
+  padding: 2.35rem;
+}
+a:hover {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  transition: color 1s ease-in-out;
+}
+
+.col-sm-6 h1 {
+  text-align: center;
+  color: red;
+}
+
+#koulukuva {
+  filter: grayscale(100%);
+  border-radius: 25%;
+  width: 75%;
+  left: 12.5%;
+  position: relative;
+  margin-top: 3rem;
+}
+
+footer {
+  border: 1px solid black;
+  background: rgb(0, 0, 0);
+  display: flex;
+  color: rgb(103, 3, 3);
+  bottom: 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  width: 100%;
+}
+#kansioRakenne {
+  margin-left: 4rem;
+  margin-bottom: 2rem;
+  width: 40%;
+  border-radius: 2.5%;
+}
+
+.kuva1 {
+  right: 0;
+  width: 5%;
+  margin: 0.2rem;
+  border-radius: 50%;
+  color: white;
+}
+.footerText {
+  color: white;
+}
+
+ul,
+li {
+  list-style: none;
+}
+li.logotxt {
+  color: white;
+}
+
+@media only screen and (max-width: 1280px) {
+  div#navigation {
+    font-size: 75%;
+  }
+}
+@media only screen and (max-width: 1050px) {
+  div#navigation {
+    font-size: 50%;
+  }
+}
+@media only screen and (max-width: 931px) {
+  div#navigation {
+    display: none;
+  }
+  div.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .dropbtn {
+    background-color: rgb(103, 3, 3);
+    border-radius: 10%;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-right: 1rem;
+  }
+  /* Style the dropdown content (hidden by default) */
+  .dropdown-content {
+    display: flex;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    position: absolute;
+    background-color: #f9f9f9;
+    font-size: 50%;
+    right: 1%;
+    border-radius: 5%;
+    min-width: 160px;
+
+    z-index: 1;
+  }
+
+  /* Style the links inside the dropdown */
+  .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+
+  /* Change color on hover */
+  .dropdown-content a:hover {
+    background-color: rgb(103, 3, 3);
+    transition: 1s;
+  }
+
+  /* Show the dropdown menu on hover */
+  .dropdown:hover .dropdown-content {
+    max-height: 300px; /* Adjust the value based on your content height */
+    transition: max-height 0.3s ease-in;
+  }
+}
+
+@media only screen and (max-width: 825px) {
+  .kuva1 {
+    display: none;
+  }
+}
+@media only screen and (max-width: 769px) {
+  #koulukuva {
+    display: none;
+  }
+  #container555 {
+    display: none;
+  }
+  .footerText {
+    font-size: 75%;
+  }
+}
+@media only screen and (max-width: 499px) {
+  body {
+    font-size: 80%;
+  }
+  .logo {
+    font-size: 150%;
+  }
+  li.logotxt {
+    font-size: 75%;
+  }
+}
+@media only screen and (max-width: 341px) {
+  body {
+    font-size: 70%;
+    font-weight: bold;
+  }
+  li.logotxt {
+    display: none;
+  }
+}
